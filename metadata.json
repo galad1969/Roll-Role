@@ -1,0 +1,8 @@
+{
+  "name": "Remix Roll \u0026 Role - RPG Dice V2",
+  "description": "Un outil complet pour générer des lancers de dés de jeux de rôle, sauvegarder des pools et consulter l\u0027historique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
